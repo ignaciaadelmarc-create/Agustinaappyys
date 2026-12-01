@@ -1,0 +1,19 @@
+# Entorno virtual (no se sube: cada uno crea el suyo)
+venv/
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuraciones locales y claves
+.env
+.streamlit/secrets.toml
+
+# Carpetas del editor
+.vscode/
+.idea/
